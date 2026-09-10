@@ -43,3 +43,4 @@ Thumbs.db
 # Local agent workspace
 .agents/
 .codex/
+.env - 복사본.example
